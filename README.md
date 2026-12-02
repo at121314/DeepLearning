@@ -45,3 +45,31 @@ https://colab.research.google.com/drive/1oRQcriQYkv7vjisO9rtS8l5xFAIqglKH?usp=sh
 
 assign 5: rnn , apply diff rnn architecture
 https://colab.research.google.com/drive/1hUNF4YYw97MJyN2DoimAeoei_PGuKjPw?usp=sharing
+
+
+
+
+
+Tensorflow dataset calling:
+
+import tensorflow as tf
+
+# 1. Load the dataset (returns NumPy arrays)
+(x_train, y_train), (x_test, y_test) = tf.keras.datasets.fashion_mnist.load_data()
+
+# 2. Normalize pixel values to [0, 1]
+x_train, x_test = x_train / 255.0, x_test / 255.0
+
+# 3. Build and train a simple model
+model = tf.keras.Sequential([
+    tf.keras.layers.Flatten(input_shape=(28, 28)),
+    tf.keras.layers.Dense(128, activation='relu'),
+    tf.keras.layers.Dense(10)
+])
+
+model.compile(optimizer='adam',
+              loss=tf.keras.losses.SparseCategoricalCrossentropy(from_logits=True),
+              metrics=['accuracy'])
+
+model.fit(x_train, y_train, epochs=5)
+
