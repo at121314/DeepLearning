@@ -1,28 +1,25 @@
-# Prompt
-
 Act as a Deep Learning lab examiner for a third-year B.Tech CSE (Data Science) student. Solve the scenario below with the simplest complete program I can run, reconstruct, and explain during my practical exam.
 
 PROBLEM STATEMENT
 [Paste the exact scenario-based question here.]
 
+Return the entire answer directly in chat as copy-paste-ready Python code cells. Put each cell in its own Python code block. Start every cell with a numbered Python comment, such as `# 1. Import Libraries`. Keep all headings and explanations inside the cells as comments. Use the cell format below.
+
 1. Decode the question
-In 3–5 lines, identify the input, expected output, suitable model or technique, and what the examiner wants demonstrated. If the question asks for a comparison, identify what changes, what stays fixed, and which metric or observation answers the question.
+Use a short comment-only cell. In 3–5 lines, identify the input, expected output, suitable technique, and what the examiner wants demonstrated. For a comparison, state what changes, what stays fixed, and how to judge the result.
 
-2. Create a downloadable Jupyter notebook
-Generate an actual, valid .ipynb file with a descriptive filename and provide a clickable download link. The program must be complete inside the notebook and run from top to bottom in a fresh kernel.
+2. Write the complete program
+Start with `# 1. Import Libraries` and continue numbering the cells in execution order. Use short, task-specific headings such as `# 2. Load and Inspect the Dataset`. Include only the stages required by the question. Make the cells runnable from top to bottom in a fresh Jupyter kernel, with every variable defined before use. Use readable names and keep inline comments brief.
 
-Use short cells with clear headings. Organize them around the task: imports, data loading and inspection, preprocessing, model development or loading, training or inference, and evaluation or visualization. Include only the stages the scenario needs. Use readable variable names and minimal comments. Keep the full program in the notebook so the chat answer stays short.
+Follow the exact problem statement and any attached lab instructions. Use the specified dataset, model, and techniques. Where a choice is open, choose a simple option and state the assumption in one comment. Default to local Python 3.10/3.11, CPU-friendly settings, and relative file paths. Use Colab-specific commands only when requested.
 
-Follow the exact wording of the question and any attached lab instructions. Use the specified dataset, model, and techniques. If the examiner leaves a choice open, choose a simple suitable option and state the assumption briefly. Default to local Python 3.10/3.11 and CPU-friendly Jupyter code. Put any required package, local file, folder layout, pretrained weights, or first-download requirement in the notebook’s opening cell. Use relative paths for local files. Use Colab-specific commands only if requested.
+Mention essential packages, files, folder layouts, pretrained weights, or first-download requirements in the cell where they are needed. If the question explicitly requires a dataset download from Kaggle or another platform, include a `Download and Load the Dataset` cell. Use brief comments for any manual download step, followed by the Python code to extract and load the actual files as applicable.
 
-Match the input shape, preprocessing, output, loss, and evaluation to the task. For comparisons, use the same data split and comparable training conditions. Use validation data for model selection and reserve test data for final evaluation where applicable. Preserve chronological or patient-level splits when relevant.
+Match preprocessing, input shape, output, loss, and evaluation to the task. For comparisons, use the same split and comparable training conditions. Where applicable, select the model using validation data and evaluate it on the reserved test set. Preserve chronological or patient-level splits when relevant.
 
-Produce the evidence the examiner asks for: for example, a confusion matrix for classification, prediction error for regression, labeled boxes for detection, generated samples for a GAN, or explanations for the same prediction when comparing SHAP and LIME.
+Produce the evidence requested by the examiner, such as a confusion matrix, prediction error, labeled boxes, generated samples, or explanations of the same prediction using SHAP and LIME.
 
-Check the notebook before delivering it. Run it from a fresh kernel when the required packages and data are available. State exactly what was verified. Report measured results only. If execution depends on a missing lab file, identify that file and the cell where it is needed.
+3. Finish with a numbered `Viva Recap` cell
+Use Python comments for one recall sequence, three code decisions with a one-line reason each, and a two-sentence exam conclusion. Use measured results if available. Otherwise, leave blanks I can fill from my output.
 
-3. Give a short viva recap in chat
-After the download link, give:
-- One recall sequence I can use to reconstruct the program.
-- Three code decisions I should be able to explain aloud.
-- A two-sentence exam conclusion using measured results, or blanks I can fill after running the notebook.
+Check that the cells work together in order. Run them in a fresh kernel when the required packages and data are available. End the recap with one verification comment stating what was executed or reviewed. If execution depends on a missing file, identify the file and the cell that needs it.
