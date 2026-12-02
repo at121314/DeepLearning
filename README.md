@@ -25,23 +25,23 @@ Use Python comments for one recall sequence, three code decisions with a one-lin
 Check that the cells work together in order. Run them in a fresh kernel when the required packages and data are available. End the recap with one verification comment stating what was executed or reviewed. If execution depends on a missing file, identify the file and the cell that needs it.
 
 
-Assign 3:
+Assign 3: cnn to skin disease classify
 https://colab.research.google.com/drive/1ZbKL4_I9JF3mOoHpFS6beer1mKqRiS63?usp=sharing
 
-Assign 2:
+Assign 2:medical image classification 
 https://colab.research.google.com/drive/1vKDEYGs7yljfqcxmmLBKynzWuDRud3cc?usp=sharing
 
-Assign 1:
+Assign 1: diff activ using mlp for loan
 https://colab.research.google.com/drive/1wrYnIicVfOd8XlbbdcgFAHeRWGnUVJ9a?usp=sharing
 
-Assifgn 4:
+Assifgn 4: yolo for vei,pede,traffic
 https://colab.research.google.com/drive/1cohPKO_og-2-Y3S6CH4HZneRGYIsNvNk?usp=sharing
 
-Assign 6:
+Assign 6:gan
 https://colab.research.google.com/drive/1AVEAvLHJafPODH4DdcGdZw1qn6rH9BmH?usp=sharing
 
-assign 7:
+assign 7:shap and lime
 https://colab.research.google.com/drive/1oRQcriQYkv7vjisO9rtS8l5xFAIqglKH?usp=sharing
 
-assign 5:
+assign 5: rnn , apply diff rnn architecture
 https://colab.research.google.com/drive/1hUNF4YYw97MJyN2DoimAeoei_PGuKjPw?usp=sharing
