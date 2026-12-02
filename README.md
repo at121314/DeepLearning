@@ -23,3 +23,25 @@ Produce the evidence requested by the examiner, such as a confusion matrix, pred
 Use Python comments for one recall sequence, three code decisions with a one-line reason each, and a two-sentence exam conclusion. Use measured results if available. Otherwise, leave blanks I can fill from my output.
 
 Check that the cells work together in order. Run them in a fresh kernel when the required packages and data are available. End the recap with one verification comment stating what was executed or reviewed. If execution depends on a missing file, identify the file and the cell that needs it.
+
+
+Assign 3:
+https://colab.research.google.com/drive/1ZbKL4_I9JF3mOoHpFS6beer1mKqRiS63?usp=sharing
+
+Assign 2:
+https://colab.research.google.com/drive/1vKDEYGs7yljfqcxmmLBKynzWuDRud3cc?usp=sharing
+
+Assign 1:
+https://colab.research.google.com/drive/1wrYnIicVfOd8XlbbdcgFAHeRWGnUVJ9a?usp=sharing
+
+Assifgn 4:
+https://colab.research.google.com/drive/1cohPKO_og-2-Y3S6CH4HZneRGYIsNvNk?usp=sharing
+
+Assign 6:
+https://colab.research.google.com/drive/1AVEAvLHJafPODH4DdcGdZw1qn6rH9BmH?usp=sharing
+
+assign 7:
+https://colab.research.google.com/drive/1oRQcriQYkv7vjisO9rtS8l5xFAIqglKH?usp=sharing
+
+assign 5:
+https://colab.research.google.com/drive/1hUNF4YYw97MJyN2DoimAeoei_PGuKjPw?usp=sharing
